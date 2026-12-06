@@ -1,0 +1,9 @@
+rsa_key.p8
+rsa_key.pub.txt
+*.pem
+*.p8
+.env
+layer/
+snowflake-layer.zip
+function.zip
+__pycache__/
